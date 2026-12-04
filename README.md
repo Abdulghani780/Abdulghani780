@@ -17,15 +17,15 @@
 
 ### 02 &bull; Concise Introduction
 
-> *"Engineering resilient systems at the intersection of enterprise software architecture, intelligent algorithms, and modern web platforms."*
+> *"Turning Ideas Into Intelligent Solutions — building intelligent applications, practical software, and reliable IT systems."*
 
-I am **Abdulghani Ali Al-Shibami (عبدالغني الشبامي)** — a Computer Systems Engineer and Full-Stack Software Developer based in Sana'a, Yemen. My engineering practice centers on building high-reliability enterprise desktop systems, scientific algorithmic workstations, and modern production-grade web applications.
+I am **Abdulghani Ali Al-Shibami (عبدالغني الشبامي)** — an **AI Engineer · Software Developer · IT Systems Builder** based in Sana'a, Yemen. I currently work as an **AI Engineer at ASAAS** and study **Information Technology at the Modern Specialized University (الجامعة التخصصية الحديثة)**. My work sits at the intersection of intelligent applications, enterprise software, and reliable IT systems — from AI-driven workflows to production-grade web platforms.
 
 ```bash
 $ identity --executive
 ───────────────────────────────────────────────────────────────────────
 NAME          : Abdulghani Ali Al-Shibami (عبدالغني الشبامي)
-POSITIONING   : Computer Systems Engineer | Full-Stack | AI Solutions
+POSITIONING   : AI Engineer | Software Developer | IT Systems Builder
 EDUCATION     : Information Technology & Computer Systems Engineering
 LOCATION      : Sana'a, Yemen 🇾🇪 (Open to Worldwide Remote Collaborations)
 CORE STACK    : C# .NET • Oracle DB • Python / SciPy • Next.js 15
