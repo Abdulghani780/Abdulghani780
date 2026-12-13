@@ -1,129 +1,127 @@
 <div align="center">
 
-<!-- 01. Animated Hero Banner -->
-<img src="https://github.com/Abdulghani780/Abdulghani780/raw/main/assets/hero.svg" alt="Abdulghani Al-Shibami Hero" width="100%" />
+<!-- Luxury Executive Hero Banner (Midnight Navy & Champagne Gold) -->
+<img src="https://github.com/Abdulghani780/Abdulghani780/raw/main/assets/hero-banner.png" alt="Abdulghani Al-Shibami — AI Engineer & IT Systems Builder" width="100%" />
 
 <br/><br/>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/abdulghani-al-shibami"><img src="https://img.shields.io/badge/LinkedIn-abdulghani--al--shibami-141414?style=for-the-badge&logo=linkedin&logoColor=F0D98C&labelColor=0A0A0A" alt="LinkedIn"></a>
-  <a href="https://www.facebook.com/alshibami.tech"><img src="https://img.shields.io/badge/Facebook-alshibami.tech-141414?style=for-the-badge&logo=facebook&logoColor=F0D98C&labelColor=0A0A0A" alt="Facebook"></a>
-  <a href="https://www.instagram.com/alshibami.tech"><img src="https://img.shields.io/badge/Instagram-alshibami.tech-141414?style=for-the-badge&logo=instagram&logoColor=F0D98C&labelColor=0A0A0A" alt="Instagram"></a>
-  <a href="mailto:samyemen987@gmail.com"><img src="https://img.shields.io/badge/Email-Direct_Contact-8A6D1F?style=for-the-badge&logo=gmail&logoColor=F5F1E6&labelColor=141414" alt="Email Direct Contact"></a>
-  <a href="https://abdulghani-al-shibami-portfolio.vercel.app/en"><img src="https://img.shields.io/badge/Portfolio-Live_Platform-141414?style=for-the-badge&logo=vercel&logoColor=D4AF37&labelColor=0A0A0A" alt="Portfolio Live Platform"></a>
+  <a href="https://abdulghani-al-shibami-portfolio.vercel.app/en"><img src="https://img.shields.io/badge/Portfolio-Live_Platform-0B1222?style=for-the-badge&logo=vercel&logoColor=E8C567&labelColor=131E36" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/abdulghani-al-shibami"><img src="https://img.shields.io/badge/LinkedIn-Personal-0B1222?style=for-the-badge&logo=linkedin&logoColor=E8C567&labelColor=131E36" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/company/abdulghani-al-shibami"><img src="https://img.shields.io/badge/LinkedIn-Company_Page-0B1222?style=for-the-badge&logo=linkedin&logoColor=E8C567&labelColor=131E36" alt="LinkedIn Company"></a>
+  <a href="https://www.facebook.com/profile.php?id=61590369100695"><img src="https://img.shields.io/badge/Facebook-AI_Page-0B1222?style=for-the-badge&logo=facebook&logoColor=E8C567&labelColor=131E36" alt="Facebook"></a>
+  <a href="https://www.instagram.com/alshibami.tech"><img src="https://img.shields.io/badge/Instagram-@alshibami.tech-0B1222?style=for-the-badge&logo=instagram&logoColor=E8C567&labelColor=131E36" alt="Instagram"></a>
+  <a href="mailto:samyemen987@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-E8C567?style=for-the-badge&logo=gmail&logoColor=0B1222&labelColor=0B1222" alt="Email"></a>
 </p>
 
 </div>
 
 ---
 
-### 02 &bull; Executive Introduction
+### 01 &bull; Executive Profile
 
 > *"Turning Ideas Into Intelligent Solutions."*
 
-I am **Abdulghani Ali Al-Shibami (عبدالغني الشبامي)** — an **AI Engineer · Software Developer · IT Systems Builder**. I currently work as an **AI Engineer at ASAAS (Sana'a, Yemen)** and study **Information Technology at Modern Specialized University (الجامعة التخصصية الحديثة)**.
+I am **Abdulghani Ali Al-Shibami (عبدالغني الشبامي)** — an **AI Engineer · Software Developer · IT Systems Builder** based in **Sana'a, Yemen**. Currently working as an **AI Engineer at ASAAS** and specializing in **Information Technology at Modern Specialized University (جامعة العلوم الحديثة)**.
 
-**Core Pillars:** `Information Technology · Software Engineering · Artificial Intelligence · Systems Architecture`
-
-```bash
-$ identity --profile
-───────────────────────────────────────────────────────────────────────────────
+```text
 NAME       : Abdulghani Ali Al-Shibami (عبدالغني الشبامي)
 ROLE       : AI Engineer · Software Developer · IT Systems Builder
-TAGLINE    : Turning Ideas Into Intelligent Solutions.
-PILLARS    : Information Technology · Software Engineering · Artificial Intelligence · Systems Architecture
-EXPERIENCE : AI Engineer at ASAAS (Sana'a, Yemen)
-EDUCATION  : Information Technology at Modern Specialized University
-LINKS      : linkedin.com/in/abdulghani-al-shibami | facebook.com/alshibami.tech | instagram.com/alshibami.tech
-───────────────────────────────────────────────────────────────────────────────
+COMPANY    : ASAAS (Sana'a, Yemen)
+EDUCATION  : Information Technology — Modern Specialized University
+FOCUS      : Applied AI & Agents · Software Engineering · Enterprise IT Architecture
+PORTFOLIO  : https://abdulghani-al-shibami-portfolio.vercel.app/en
 ```
 
 ---
 
-### 03 &bull; Selected Engineering Work
+### 02 &bull; Selected Engineering & AI Work
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4 align="left">🖥️ Campus IT Infrastructure Tracker</h4>
-      <p><b>Institutional Hardware &amp; IT Asset Lifecycle Workstation</b></p>
-      <p>Enterprise desktop workstation built to track institutional hardware lifecycles, lab maintenance, and departmental IT infrastructure.</p>
+      <h4 align="left">🕵️ ASAAS AI Data Detective Agent</h4>
+      <p><b>Verified Agentic Orchestrator &amp; Analytics Platform</b></p>
+      <p>Autonomous AI data detective featuring sandboxed Python execution, verified multi-step orchestration, branded exports (PDF/Excel/CSV), and Liquid Glass <code>asaas-ui</code>.</p>
       <ul>
-        <li><b>Technologies:</b> C# .NET 4.8 &bull; Windows Forms &bull; Oracle DB &bull; PL/SQL</li>
-        <li><b>Focus:</b> Multi-tiered relational schemas, transaction integrity, and structured audit reporting.</li>
+        <li><b>Stack:</b> TypeScript &bull; Sandboxed Python &bull; Agentic Workflows</li>
       </ul>
-      <p>🔗 <b>Repository:</b> <a href="https://github.com/Abdulghani780/Campuse-IT-Tracker"><code>Abdulghani780/Campuse-IT-Tracker</code></a></p>
+      <p>🔗 <a href="https://github.com/Abdulghani780/asaas-data-detective-agent"><code>Abdulghani780/asaas-data-detective-agent</code></a></p>
     </td>
     <td width="50%" valign="top">
-      <h4 align="left">🤖 YUSRA (AI Summit Yemen 2026)</h4>
-      <p><b>Intelligent Assistant &amp; Applied AI System</b></p>
-      <p>Applied artificial intelligence initiative engineered for AI Summit Yemen 2026, bridging natural language workflows with structured domain intelligence.</p>
+      <h4 align="left">🎓 Scholarship Agent (بوابة وكيل المنح المعتمدة)</h4>
+      <p><b>AI Scholarship Matching &amp; Evaluation Agent</b></p>
+      <p>Intelligent scholarship matching and evaluation portal powered by live web search and a chronological application planner.</p>
       <ul>
-        <li><b>Focus:</b> Applied AI engineering, intelligent workflow orchestration, and bilingual user experience.</li>
-        <li><b>Context:</b> Built under the AI Engineer track for AI Summit Yemen 2026.</li>
+        <li><b>Stack:</b> TypeScript &bull; Live Web Search &bull; AI Evaluation</li>
       </ul>
+      <p>🔗 <a href="https://github.com/Abdulghani780/scholarship-agent"><code>Abdulghani780/scholarship-agent</code></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4 align="left">🤖 YUSRA (AI Summit Yemen 2026)</h4>
+      <p><b>Applied AI &amp; Computer Vision System</b></p>
+      <p>Applied artificial intelligence initiative engineered for AI Summit Yemen 2026, bridging computer vision and natural language workflows with structured domain intelligence.</p>
+      <ul>
+        <li><b>Focus:</b> Applied AI &bull; Computer Vision &bull; Bilingual UX</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h4 align="left">🖥️ Campus IT Infrastructure Tracker</h4>
+      <p><b>Institutional Hardware &amp; IT Asset Lifecycle Workstation</b></p>
+      <p>Enterprise desktop workstation built around ITIL workflows, RBAC security, and Oracle database design (ERD) for structured IT asset &amp; incident management.</p>
+      <ul>
+        <li><b>Stack:</b> C# .NET 4.8 &bull; WinForms &bull; Oracle DB &bull; PL/SQL</li>
+      </ul>
+      <p>🔗 <a href="https://github.com/Abdulghani780/Campuse-IT-Tracker"><code>Abdulghani780/Campuse-IT-Tracker</code></a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h4 align="left">🏢 Yemen Terabyte ERP (In Development)</h4>
-      <p><b>Enterprise Resource Planning &amp; Business Systems Architecture</b></p>
-      <p>Modular enterprise resource planning platform currently in active development to unify core operations, data integrity, and scalable business workflows.</p>
-      <ul>
-        <li><b>Focus:</b> Systems architecture, relational data modeling, and role-based enterprise operations.</li>
-        <li><b>Status:</b> In Development.</li>
-      </ul>
+      <p><b>Enterprise Resource Planning &amp; Business Systems</b></p>
+      <p>Modular ERP platform in active development to unify core business operations, accounting/inventory, and scalable role-based workflows.</p>
     </td>
     <td width="50%" valign="top">
       <h4 align="left">🔬 MetaAlgorithm Lab</h4>
-      <p><b>Scientific Algorithmic Optimization &amp; Analysis Workstation</b></p>
-      <p>Interactive GUI platform implementing metaheuristic algorithms (Genetic Algorithm, Particle Swarm Optimization, Simulated Annealing) with convergence visualizers.</p>
+      <p><b>Scientific Optimization &amp; Analysis Workstation</b></p>
+      <p>Interactive GUI platform implementing metaheuristic algorithms (Genetic Algorithm, PSO, Simulated Annealing) with real-time convergence visualizers.</p>
       <ul>
-        <li><b>Technologies:</b> Python 3.10+ &bull; PyQt6 &bull; SciPy &bull; NumPy &bull; Matplotlib</li>
-        <li><b>Features:</b> Real-time parameter tuning, benchmark mathematical landscapes, and dynamic plotting.</li>
+        <li><b>Stack:</b> Python &bull; PyQt6 &bull; SciPy &bull; NumPy &bull; Matplotlib</li>
       </ul>
-      <p>🔗 <b>Repository:</b> <a href="https://github.com/Abdulghani780/MetaAlgorithmLab"><code>Abdulghani780/MetaAlgorithmLab</code></a></p>
     </td>
   </tr>
 </table>
 
 ---
 
-### 04 &bull; Technical Stack & Toolchain
+### 03 &bull; Technical Stack & Toolchain
 
 <div align="center">
 
 | Pillar | Core Technologies |
 |---|---|
-| **Enterprise & Systems** | `C#` &bull; `.NET Framework` &bull; `WinForms` &bull; `Oracle Database` &bull; `PL/SQL` &bull; `Systems Architecture` |
-| **AI & Scientific Computing** | `Python` &bull; `PyQt6` &bull; `NumPy` &bull; `SciPy` &bull; `Matplotlib` &bull; `Metaheuristics` |
-| **Software & Web Engineering** | `Next.js` &bull; `React` &bull; `TypeScript` &bull; `PostgreSQL` &bull; `Tailwind CSS` &bull; `PHP` &bull; `MySQL` |
-| **DevOps & Infrastructure** | `Git` &bull; `GitHub Actions` &bull; `Vercel` &bull; `Linux` &bull; `REST APIs` |
+| **AI & Agentic Systems** | `LLM Orchestration` &bull; `n8n` &bull; `Computer Vision` &bull; `Python` &bull; `SciPy` &bull; `NumPy` |
+| **Software & Web Engineering** | `TypeScript` &bull; `Next.js` &bull; `React` &bull; `Tailwind CSS` &bull; `PostgreSQL` &bull; `REST APIs` |
+| **Enterprise & IT Systems** | `C#` &bull; `.NET Framework` &bull; `Oracle DB` &bull; `PL/SQL` &bull; `ITIL` &bull; `Systems Architecture` |
+| **Cloud & Infrastructure** | `Docker` &bull; `Cloudflare Tunnels` &bull; `Git` &bull; `Vercel` &bull; `Linux` |
 
 </div>
 
 ---
 
-### 05 &bull; GitHub Activity
+### 04 &bull; GitHub Activity
 
 <div align="center">
   <table border="0">
     <tr>
       <td>
-        <img height="185" src="https://github-readme-stats-anuraghazra1.vercel.app/api?username=Abdulghani780&show_icons=true&title_color=F0D98C&text_color=F5F1E6&icon_color=D4AF37&border_color=8A6D1F&bg_color=0A0A0A&hide_border=false" alt="Abdulghani's GitHub Stats" />
+        <img height="185" src="https://github-readme-stats-anuraghazra1.vercel.app/api?username=Abdulghani780&show_icons=true&title_color=E8C567&text_color=FFFFFF&icon_color=E8C567&border_color=E8C567&bg_color=0B1222&hide_border=false" alt="Abdulghani's GitHub Stats" />
       </td>
       <td>
-        <img height="185" src="https://github-readme-stats-anuraghazra1.vercel.app/api/top-langs/?username=Abdulghani780&layout=compact&title_color=F0D98C&text_color=F5F1E6&border_color=8A6D1F&bg_color=0A0A0A&hide_border=false" alt="Top Languages" />
+        <img height="185" src="https://github-readme-stats-anuraghazra1.vercel.app/api/top-langs/?username=Abdulghani780&layout=compact&title_color=E8C567&text_color=FFFFFF&border_color=E8C567&bg_color=0B1222&hide_border=false" alt="Top Languages" />
       </td>
     </tr>
   </table>
-</div>
-
----
-
-<div align="center">
-
-<!-- 06. Minimal Animated SVG Footer -->
-<img src="https://github.com/Abdulghani780/Abdulghani780/raw/main/assets/footer.svg" alt="Footer" width="100%" />
-
 </div>
