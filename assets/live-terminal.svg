@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 250" width="100%">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B101B"/>
+      <stop offset="100%" stop-color="#131B2E"/>
+    </linearGradient>
+    <linearGradient id="goldBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B88E35"/>
+      <stop offset="50%" stop-color="#F5D98A"/>
+      <stop offset="100%" stop-color="#E8C567"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: 'Segoe UI', Consolas, monospace; font-size: 13px; fill: #E5E7EB; }
+      .gold { font-family: 'Segoe UI', Consolas, monospace; font-size: 13px; fill: #E8C567; font-weight: 600; }
+      .dim  { font-family: 'Segoe UI', Consolas, monospace; font-size: 12px; fill: #9CA3AF; }
+      .hdr  { font-family: 'Segoe UI', sans-serif; font-size: 13px; fill: #F9FAFB; font-weight: 700; letter-spacing: 0.8px; }
+    </style>
+  </defs>
+
+  <!-- Card Frame -->
+  <rect x="1" y="1" width="858" height="248" rx="12" fill="url(#bg)" stroke="#E8C567" stroke-opacity="0.45" stroke-width="1.5"/>
+  <!-- Top Bar -->
+  <rect x="1" y="1" width="858" height="36" rx="12" fill="#0F172A"/>
+  <rect x="1" y="25" width="858" height="12" fill="#0F172A"/>
+  <line x1="1" y1="37" x2="859" y2="37" stroke="#E8C567" stroke-opacity="0.25"/>
+
+  <!-- Window Dots -->
+  <circle cx="22" cy="19" r="5" fill="#EF4444" fill-opacity="0.85"/>
+  <circle cx="40" cy="19" r="5" fill="#F59E0B" fill-opacity="0.85"/>
+  <circle cx="58" cy="19" r="5" fill="#10B981" fill-opacity="0.85"/>
+  <text x="82" y="23" class="hdr">ABDULGHANI.SYS — LIVE ENGINEERING CONSOLE</text>
+
+  <!-- Pulsing Online Indicator -->
+  <circle cx="764" cy="19" r="4.5" fill="#10B981">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/>
+  </circle>
+  <text x="776" y="23" class="gold">ONLINE</text>
+
+  <!-- Left Column: Identity -->
+  <text x="26" y="68" class="gold">$ whoami</text>
+  <text x="26" y="90" class="mono">Abdulghani Al-Shibami | AI Engineer @ ASAAS</text>
+  <text x="26" y="112" class="dim">Sana'a, Yemen • IT @ Modern Specialized University</text>
+
+  <text x="26" y="148" class="gold">$ current_focus --active</text>
+  <text x="26" y="170" class="mono">&gt; Multi-Agent AI Workflows &amp; LLM Orchestration</text>
+  <text x="26" y="192" class="mono">&gt; Full-Stack TypeScript, Python &amp; Oracle/SQL Systems</text>
+  <text x="26" y="218" class="gold">$ ready_<tspan fill="#E8C567"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>|</tspan></text>
+
+  <!-- Vertical Divider -->
+  <line x1="455" y1="54" x2="455" y2="226" stroke="#E8C567" stroke-opacity="0.22"/>
+
+  <!-- Right Column: Animated Project Activity Bars -->
+  <text x="480" y="68" class="gold">ACTIVE SYSTEMS &amp; PROJECTS</text>
+
+  <text x="480" y="96" class="mono">ASAAS AI Data Detective</text>
+  <rect x="665" y="86" width="165" height="8" rx="4" fill="#1E293B"/>
+  <rect x="665" y="86" width="150" height="8" rx="4" fill="url(#goldBar)">
+    <animate attributeName="width" values="130;160;130" dur="3.5s" repeatCount="indefinite"/>
+  </rect>
+
+  <text x="480" y="128" class="mono">Scholarship Agent</text>
+  <rect x="665" y="118" width="165" height="8" rx="4" fill="#1E293B"/>
+  <rect x="665" y="118" width="142" height="8" rx="4" fill="url(#goldBar)">
+    <animate attributeName="width" values="120;152;120" dur="4s" repeatCount="indefinite"/>
+  </rect>
+
+  <text x="480" y="160" class="mono">YUSRA (AI Summit 2026)</text>
+  <rect x="665" y="150" width="165" height="8" rx="4" fill="#1E293B"/>
+  <rect x="665" y="150" width="155" height="8" rx="4" fill="url(#goldBar)">
+    <animate attributeName="width" values="140;165;140" dur="3.1s" repeatCount="indefinite"/>
+  </rect>
+
+  <text x="480" y="192" class="mono">Campus IT Tracker</text>
+  <rect x="665" y="182" width="165" height="8" rx="4" fill="#1E293B"/>
+  <rect x="665" y="182" width="148" height="8" rx="4" fill="url(#goldBar)">
+    <animate attributeName="width" values="135;158;135" dur="4.4s" repeatCount="indefinite"/>
+  </rect>
+
+  <text x="480" y="224" class="mono">Yemen Terabyte ERP</text>
+  <rect x="665" y="214" width="165" height="8" rx="4" fill="#1E293B"/>
+  <rect x="665" y="214" width="128" height="8" rx="4" fill="url(#goldBar)">
+    <animate attributeName="width" values="110;145;110" dur="2.9s" repeatCount="indefinite"/>
+  </rect>
+</svg>
