@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- 3D Luxury Hero Banner -->
-<a href="https://github.com/Abdulghani780?tab=repositories">
+<a href="https://abdulghani-alshibami-portfolio.vercel.app/en">
   <img src="https://github.com/Abdulghani780/Abdulghani780/raw/main/assets/hero-banner.png" alt="Abdulghani Al-Shibami — 3D Luxury Banner" width="100%" />
 </a>
 
@@ -16,7 +16,7 @@
 
 <!-- Interactive Navigation & Live Profile Counter -->
 <p align="center">
-  <a href="https://github.com/Abdulghani780?tab=repositories"><img src="https://img.shields.io/badge/Projects-Explore_Repos-B8860B?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=0B1222" alt="Projects"></a>
+  <a href="https://abdulghani-alshibami-portfolio.vercel.app/en"><img src="https://img.shields.io/badge/Portfolio-Explore_Live-B8860B?style=for-the-badge&logo=vercel&logoColor=FFFFFF&labelColor=0B1222" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/abdulghani-al-shibami"><img src="https://img.shields.io/badge/LinkedIn-Connect-0B1222?style=for-the-badge&labelColor=161B26" alt="LinkedIn"></a>
   <a href="https://www.linkedin.com/company/abdulghani-al-shibami"><img src="https://img.shields.io/badge/LinkedIn-Company-0B1222?style=for-the-badge&labelColor=161B26" alt="LinkedIn Company"></a>
   <a href="https://www.facebook.com/profile.php?id=61590369100695"><img src="https://img.shields.io/badge/Facebook-Page-0B1222?style=for-the-badge&logo=facebook&logoColor=E8C567&labelColor=161B26" alt="Facebook"></a>
